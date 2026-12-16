@@ -15,7 +15,7 @@
     "chromatic": "pnpm with-env chromatic --exit-zero-on-changes --exit-once-uploaded"
   },
   "engines": {
-    "node": "^24.21"
+    "node": "^24.24"
   },
   "dependencies": {
     "@storybook/addon-a11y": "^10.6.0",
