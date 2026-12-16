@@ -1,3 +1,10 @@
+## [1.0.3](https://github.com/inclusion-numerique/la-base/compare/v1.0.2...v1.0.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **inscription:** n'envoie plus de données personnelles à Sentry ([#493](https://github.com/inclusion-numerique/la-base/issues/493)) ([86a2ecb](https://github.com/inclusion-numerique/la-base/commit/86a2ecbeb09e0be68880f7a6ef160f22ebeacb04))
+
 ## [1.0.2](https://github.com/inclusion-numerique/la-base/compare/v1.0.1...v1.0.2) (2026-12-16)
 
 
