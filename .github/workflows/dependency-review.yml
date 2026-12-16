@@ -1,11 +1,16 @@
 name: 'Dependency Review'
-on: [pull_request]
+on:
+  pull_request:
+  merge_group:
+    types:
+      - checks_requested
 
 permissions:
   contents: read
 
 jobs:
   dependency-review:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - name: 'Checkout Repository'
