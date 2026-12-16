@@ -85,104 +85,90 @@ const EmailSignupForm = ({
     form.formState.isSubmitting || form.formState.isSubmitSuccessful
 
   return (
-    <>
-      <script
-        type="module"
-        src="/lib/@friendlycaptcha/sdk@0.1.30/site.min.js"
-        async
-        defer
-      ></script>
-      <script
-        noModule
-        src="/lib/@friendlycaptcha/sdk@0.1.30/site.compat.min.js"
-        async
-        defer
-      ></script>
-      <form id="signup-with-email" onSubmit={form.handleSubmit(onSubmit)}>
-        {error ? (
-          <div className="fr-fieldset__element">
-            <div className="fr-alert fr-alert--error fr-alert--sm">
-              <p>{error}</p>
-            </div>
+    <form id="signup-with-email" onSubmit={form.handleSubmit(onSubmit)}>
+      {error ? (
+        <div className="fr-fieldset__element">
+          <div className="fr-alert fr-alert--error fr-alert--sm">
+            <p>{error}</p>
           </div>
-        ) : null}
-        <InputFormField
-          control={form.control}
-          path="email"
-          label="Email"
-          hint="Format attendu : support@lesbases.anct.gouv.fr"
-          disabled={isLoading}
-          autoComplete="email"
-        />
-        <InputFormField
-          control={form.control}
-          path="firstName"
-          label="Prénom"
-          disabled={isLoading}
-          autoComplete="given-name"
-        />
-        <InputFormField
-          control={form.control}
-          path="lastName"
-          label="Nom"
-          disabled={isLoading}
-          autoComplete="family-name"
-        />
-        <div className="fr-my-6v">
-          <CaptchaWidget
-            ref={captchaRef}
-            onComplete={onCaptchaComplete}
-            onError={onCaptchaError}
-            onExpire={onCaptchaExpire}
-          />
-          {form.formState.errors.captcha && (
-            <p
-              id={`captcha__error`}
-              className={classNames('fr-error-text fr-width-full', {
-                'fr-mt-1v': !!form.formState.errors.captcha,
-              })}
-            >
-              {form.formState.errors.captcha.message}
-            </p>
-          )}
         </div>
-        <CheckboxFormField
-          control={form.control}
-          path="policyAccepted"
-          data-testid="cgu"
-          label={
-            <span>
-              J&lsquo;ai lu et j&lsquo;accepte les 
-              <ExternalLink href="/cgu" className="fr-btn--no-after fr-link">
-                conditions générales d'utilisation du service
-              </ExternalLink>
-               ainsi que la{' '}
-              <ExternalLink
-                href="/confidentialite"
-                className="fr-btn--no-after fr-link"
-              >
-                politique de confidentialité.
-              </ExternalLink>
-            </span>
-          }
-          disabled={isLoading}
+      ) : null}
+      <InputFormField
+        control={form.control}
+        path="email"
+        label="Email"
+        hint="Format attendu : support@lesbases.anct.gouv.fr"
+        disabled={isLoading}
+        autoComplete="email"
+      />
+      <InputFormField
+        control={form.control}
+        path="firstName"
+        label="Prénom"
+        disabled={isLoading}
+        autoComplete="given-name"
+      />
+      <InputFormField
+        control={form.control}
+        path="lastName"
+        label="Nom"
+        disabled={isLoading}
+        autoComplete="family-name"
+      />
+      <div className="fr-my-6v">
+        <CaptchaWidget
+          ref={captchaRef}
+          onComplete={onCaptchaComplete}
+          onError={onCaptchaError}
+          onExpire={onCaptchaExpire}
         />
-
-        <div className="fr-width-full">
-          <Button
-            iconId="fr-icon-account-circle-line"
-            type="submit"
-            size="large"
-            {...buttonLoadingClassname(
-              isLoading,
-              'fr-width-full fr-flex fr-justify-content-center fr-mt-10v',
-            )}
+        {form.formState.errors.captcha && (
+          <p
+            id={`captcha__error`}
+            className={classNames('fr-error-text fr-width-full', {
+              'fr-mt-1v': !!form.formState.errors.captcha,
+            })}
           >
-            Créer mon compte
-          </Button>
-        </div>
-      </form>
-    </>
+            {form.formState.errors.captcha.message}
+          </p>
+        )}
+      </div>
+      <CheckboxFormField
+        control={form.control}
+        path="policyAccepted"
+        data-testid="cgu"
+        label={
+          <span>
+            J&lsquo;ai lu et j&lsquo;accepte les 
+            <ExternalLink href="/cgu" className="fr-btn--no-after fr-link">
+              conditions générales d'utilisation du service
+            </ExternalLink>
+             ainsi que la{' '}
+            <ExternalLink
+              href="/confidentialite"
+              className="fr-btn--no-after fr-link"
+            >
+              politique de confidentialité.
+            </ExternalLink>
+          </span>
+        }
+        disabled={isLoading}
+      />
+
+      <div className="fr-width-full">
+        <Button
+          iconId="fr-icon-account-circle-line"
+          type="submit"
+          size="large"
+          {...buttonLoadingClassname(
+            isLoading,
+            'fr-width-full fr-flex fr-justify-content-center fr-mt-10v',
+          )}
+        >
+          Créer mon compte
+        </Button>
+      </div>
+    </form>
   )
 }
 
