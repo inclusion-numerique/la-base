@@ -5,7 +5,7 @@
   "license": "AGPL-3.0-or-later",
   "private": true,
   "engines": {
-    "node": "^24.21"
+    "node": "^24.24"
   },
   "packageManager": "pnpm@12.6.0",
   "scripts": {
@@ -35,7 +35,7 @@
     "prepare": "husky"
   },
   "volta": {
-    "node": "24.21.0"
+    "node": "24.24.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.14",

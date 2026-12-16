@@ -57,7 +57,7 @@ Licence : [AGPL-3.0-or-later](./LICENSE)
 ## Prerequis
 
 - [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/) 24.21, version de `.nvmrc` (recommandation : utiliser [nvm](https://github.com/nvm-sh/nvm))
+- [Node.js](https://nodejs.org/) 24.24, version de `.nvmrc` (recommandation : utiliser [nvm](https://github.com/nvm-sh/nvm))
 - [pnpm](https://pnpm.io/) 12.x
 - [Docker](https://www.docker.com/) et Docker Compose (optionnel mais recommande)
 - [PostgreSQL](https://www.postgresql.org/) (optionnel si Docker est utilise)
