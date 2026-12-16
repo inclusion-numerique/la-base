@@ -17,6 +17,9 @@ on:
       - 'test/*'
       - 'renovate/**'
       - 'main'
+  merge_group:
+    types:
+      - checks_requested
 
 permissions:
   contents: read
@@ -46,6 +49,7 @@ jobs:
 
   commit-check:
     name: Lint commits
+    if: github.event_name != 'merge_group'
     runs-on: ubuntu-latest
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}-commit-check
@@ -331,6 +335,7 @@ jobs:
 
   chromatic:
     name: Chromatic
+    if: github.event_name != 'merge_group'
     runs-on: ubuntu-latest
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}-chromatic
@@ -352,7 +357,7 @@ jobs:
 
   infrastructure-changes:
     name: Infrastructure changes
-    if: github.ref_name != 'main'
+    if: github.ref_name != 'main' && github.event_name != 'merge_group'
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.changes.outputs.changed }}

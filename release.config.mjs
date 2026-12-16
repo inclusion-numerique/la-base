@@ -6,11 +6,9 @@ export default {
     '@semantic-release/changelog',
     ['@semantic-release/npm', { npmPublish: false }],
     [
-      '@semantic-release/git',
+      '@semantic-release/exec',
       {
-        assets: ['package.json', 'CHANGELOG.md'],
-        message:
-          'chore(release): ${nextRelease.version} [skip ci]\n\n${nextRelease.notes}',
+        prepareCmd: 'bash scripts/commit-de-release.sh ${nextRelease.version}',
       },
     ],
     [
