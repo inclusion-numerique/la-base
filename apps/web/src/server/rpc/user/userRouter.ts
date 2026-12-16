@@ -6,7 +6,6 @@ import { currentCguVersion } from '@app/web/features/cgu/currentCguVersion'
 import { PublicWebAppConfig } from '@app/web/PublicWebAppConfig'
 import { prismaClient } from '@app/web/prismaClient'
 import { ServerWebAppConfig } from '@app/web/ServerWebAppConfig'
-import { extractBotDetectionHeaders } from '@app/web/server/rpc/botDetection'
 import {
   protectedProcedure,
   publicProcedure,
@@ -14,7 +13,6 @@ import {
 } from '@app/web/server/rpc/createRouter'
 import { ServerUserSignupValidation } from '@app/web/server/rpc/user/userSignup.server'
 import { createAvailableSlug } from '@app/web/server/slug/createAvailableSlug'
-import * as Sentry from '@sentry/nextjs'
 import { v4 } from 'uuid'
 import { formatName } from './formatName'
 
@@ -25,21 +23,7 @@ export const userRouter = router({
     .mutation(
       async ({
         input: { firstName: firstNameInput, lastName: lastNameInput, email },
-        ctx: { req },
       }) => {
-        // Extract all relevant headers with proper typing
-        const headers = extractBotDetectionHeaders(req)
-
-        Sentry.captureMessage('New signnup', {
-          level: 'info',
-          extra: {
-            firstName: firstNameInput,
-            lastName: lastNameInput,
-            email,
-            headers, // Include all headers for debugging
-          },
-        })
-
         const firstName =
           firstNameInput == null ? null : formatName(firstNameInput)
         const lastName =
