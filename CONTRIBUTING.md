@@ -472,6 +472,8 @@ Les workflows sont dans `.github/workflows` :
 
 [Renovate](https://docs.renovatebot.com), configure dans `renovate.json`, propose chaque samedi les montees de paquets npm, d'actions GitHub, d'images Docker et d'OpenTofu, apres la meme quarantaine de 15 jours que pnpm. Les versions mineures et correctives de Node.js font exception : elles portent ses correctifs de securite, et arrivent dans une PR a part, sans attendre. Ses PR passent toute la CI et se relisent comme les autres ; aucune n'est fusionnee automatiquement.
 
+Aucun paquet n'echappe en permanence a la quarantaine. Un correctif de securite plus recent s'ajoute a `minimumReleaseAgeExclude`, dans `pnpm-workspace.yaml`, pour sa seule version exacte (`paquet@1.2.3`), puis s'en retire une fois les 15 jours passes.
+
 ---
 
 ## Procedures de contribution
