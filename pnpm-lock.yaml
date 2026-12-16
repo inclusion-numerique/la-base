@@ -317,7 +317,7 @@ importers:
         version: 1.35.0
       '@faire/mjml-react':
         specifier: ^4.0.1
-        version: 4.0.1(mjml@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        version: 4.0.1(mjml@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@fastify/busboy':
         specifier: ^3.2.2
         version: 3.2.2
@@ -431,7 +431,7 @@ importers:
         version: 11.5.3
       mjml:
         specifier: ^5.4.1
-        version: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+        version: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
       nanoid:
         specifier: ^6.0.1
         version: 6.0.1
@@ -652,7 +652,7 @@ importers:
         version: 1.15.1(cypress@16.1.0)
       next:
         specifier: ^16.3.8
-        version: 16.3.8(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.9.1)(@types/node@24.19.1)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sass@1.93.2)
+        version: 16.3.8(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.9.1)(@types/node@24.19.1)(babel-plugin-macros@3.1.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sass@1.93.2)
       react:
         specifier: ^19.3.0
         version: 19.3.0
@@ -698,13 +698,13 @@ importers:
     dependencies:
       '@faire/mjml-react':
         specifier: ^4.0.1
-        version: 4.0.1(mjml@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        version: 4.0.1(mjml@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       html-minifier-terser:
         specifier: ^7.2.0
         version: 7.2.0
       mjml:
         specifier: ^5.4.1
-        version: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+        version: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
       react:
         specifier: ^19.3.0
         version: 19.3.0
@@ -10985,8 +10985,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -13487,10 +13487,10 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@faire/mjml-react@4.0.1(mjml@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+  '@faire/mjml-react@4.0.1(mjml@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
     dependencies:
       lodash.kebabcase: 4.1.1
-      mjml: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
@@ -19165,7 +19165,7 @@ snapshots:
       he: 1.2.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.51.2
+      terser: 5.51.4
 
   html-minifier-terser@7.2.0:
     dependencies:
@@ -19175,7 +19175,7 @@ snapshots:
       entities: 4.5.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.51.2
+      terser: 5.51.4
 
   html-to-text@10.0.1:
     dependencies:
@@ -19205,7 +19205,7 @@ snapshots:
     optionalDependencies:
       webpack: 5.111.1(@swc/core@1.16.2(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.28))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(postcss@8.5.28)(svgo@4.1.0)(uglify-js@3.19.3)
 
-  htmlnano@3.3.1(cssnano@7.1.9(postcss@8.5.28))(postcss@8.5.28)(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  htmlnano@3.3.1(cssnano@7.1.9(postcss@8.5.28))(postcss@8.5.28)(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@types/relateurl': 0.2.33
       commander: 14.0.3
@@ -19216,7 +19216,7 @@ snapshots:
       postcss: 8.5.28
       relateurl: 0.2.7
       svgo: 4.1.0
-      terser: 5.51.2
+      terser: 5.51.4
     transitivePeerDependencies:
       - typescript
 
@@ -20404,7 +20404,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.111.1(@swc/core@1.16.2(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.28))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(postcss@8.5.28)(sharp@0.35.5(@types/node@24.19.1))(svgo@4.1.0)(uglify-js@3.19.3)
     optionalDependencies:
       '@swc/core': 1.16.2(@swc/helpers@0.5.23)
@@ -20423,7 +20423,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.111.1(@swc/core@1.16.2(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.28))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(postcss@8.5.28)(svgo@4.1.0)(uglify-js@3.19.3)
     optionalDependencies:
       '@swc/core': 1.16.2(@swc/helpers@0.5.23)
@@ -20438,11 +20438,11 @@ snapshots:
 
   minipass@7.1.3: {}
 
-  mjml-accordion@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-accordion@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20452,11 +20452,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-body@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-body@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20466,11 +20466,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-button@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-button@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20480,11 +20480,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-carousel@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-carousel@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20494,16 +20494,16 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-cli@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-cli@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       chokidar: 4.0.3
       glob: 13.0.6
       lodash: 4.18.1
       minimatch: 10.2.6
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
       mjml-parser-xml: 5.4.1
-      mjml-preset-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-preset-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
       mjml-validator: 5.4.1
       yargs: 17.7.3
     transitivePeerDependencies:
@@ -20515,11 +20515,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-column@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-column@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20529,14 +20529,14 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-core@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-core@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       cheerio: 1.2.0
       cssnano: 7.1.9(postcss@8.5.28)
       cssnano-preset-lite: 4.0.6(postcss@8.5.28)
       detect-node: 2.1.0
-      htmlnano: 3.3.1(cssnano@7.1.9(postcss@8.5.28))(postcss@8.5.28)(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      htmlnano: 3.3.1(cssnano@7.1.9(postcss@8.5.28))(postcss@8.5.28)(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
       js-beautify: 2.0.3
       juice: 11.1.1
       lodash: 4.18.1
@@ -20552,11 +20552,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-divider@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-divider@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20566,11 +20566,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-group@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-group@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20580,11 +20580,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-head-attributes@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-head-attributes@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20594,11 +20594,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-head-breakpoint@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-head-breakpoint@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20608,11 +20608,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-head-font@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-head-font@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20622,11 +20622,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-head-html-attributes@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-head-html-attributes@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20636,11 +20636,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-head-preview@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-head-preview@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20650,11 +20650,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-head-style@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-head-style@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20664,11 +20664,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-head-title@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-head-title@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20678,11 +20678,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-head@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-head@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20692,11 +20692,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-hero@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-hero@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20706,11 +20706,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-image@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-image@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20720,11 +20720,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-navbar@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-navbar@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20741,34 +20741,34 @@ snapshots:
       htmlparser2: 9.1.0
       lodash: 4.18.1
 
-  mjml-preset-core@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-preset-core@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
-      mjml-accordion: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-body: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-button: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-carousel: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-column: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-divider: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-group: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-head: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-head-attributes: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-head-breakpoint: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-head-font: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-head-html-attributes: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-head-preview: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-head-style: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-head-title: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-hero: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-image: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-navbar: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-raw: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-section: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-social: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-spacer: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-table: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-text: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-wrapper: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-accordion: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-body: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-button: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-carousel: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-column: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-divider: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-group: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-head: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-head-attributes: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-head-breakpoint: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-head-font: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-head-html-attributes: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-head-preview: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-head-style: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-head-title: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-hero: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-image: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-navbar: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-raw: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-section: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-social: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-spacer: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-table: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-text: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-wrapper: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20778,11 +20778,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-raw@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-raw@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20792,11 +20792,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-section@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-section@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20806,11 +20806,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-social@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-social@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20820,11 +20820,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-spacer@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-spacer@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20834,11 +20834,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-table@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-table@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20848,11 +20848,11 @@ snapshots:
       - typescript
       - uncss
 
-  mjml-text@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-text@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20866,12 +20866,12 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.29.7
 
-  mjml-wrapper@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml-wrapper@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
       lodash: 4.18.1
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-section: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-section: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
     transitivePeerDependencies:
       - purgecss
       - relateurl
@@ -20881,12 +20881,12 @@ snapshots:
       - typescript
       - uncss
 
-  mjml@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2):
+  mjml@5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2):
     dependencies:
       '@babel/runtime': 7.29.7
-      mjml-cli: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
-      mjml-preset-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.2)(typescript@7.0.2)
+      mjml-cli: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
+      mjml-preset-core: 5.4.1(relateurl@0.2.7)(svgo@4.1.0)(terser@5.51.4)(typescript@7.0.2)
       mjml-validator: 5.4.1
     transitivePeerDependencies:
       - purgecss
@@ -21001,33 +21001,6 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
       styled-jsx: 5.1.6(@babel/core@7.29.7(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@19.3.0)
-    optionalDependencies:
-      '@next/swc-darwin-arm64': 16.3.8
-      '@next/swc-darwin-x64': 16.3.8
-      '@next/swc-linux-arm64-gnu': 16.3.8
-      '@next/swc-linux-arm64-musl': 16.3.8
-      '@next/swc-linux-x64-gnu': 16.3.8
-      '@next/swc-linux-x64-musl': 16.3.8
-      '@next/swc-win32-arm64-msvc': 16.3.8
-      '@next/swc-win32-x64-msvc': 16.3.8
-      '@opentelemetry/api': 1.9.1
-      sass: 1.93.2
-      sharp: 0.35.5(@types/node@24.19.1)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@types/node'
-      - babel-plugin-macros
-
-  next@16.3.8(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.9.1)(@types/node@24.19.1)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sass@1.93.2):
-    dependencies:
-      '@next/env': 16.3.8
-      '@swc/helpers': 0.5.23
-      baseline-browser-mapping: 2.11.25
-      caniuse-lite: 1.0.30001810
-      postcss: 8.5.23
-      react: 19.3.0
-      react-dom: 19.3.0(react@19.3.0)
-      styled-jsx: 5.1.6(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0)
     optionalDependencies:
       '@next/swc-darwin-arm64': 16.3.8
       '@next/swc-darwin-x64': 16.3.8
@@ -23321,13 +23294,6 @@ snapshots:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       babel-plugin-macros: 3.1.0
 
-  styled-jsx@5.1.6(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0):
-    dependencies:
-      client-only: 0.0.1
-      react: 19.3.0
-    optionalDependencies:
-      '@babel/core': 7.29.7(supports-color@8.1.1)
-
   styled-jsx@5.1.7(@babel/core@7.29.7(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@19.3.0):
     dependencies:
       client-only: 0.0.1
@@ -23437,7 +23403,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.111.1(@swc/core@1.16.2(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.28))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(postcss@8.5.28)(sharp@0.35.5(@types/node@24.19.1))(svgo@4.1.0)(uglify-js@3.19.3)
     optionalDependencies:
       '@swc/core': 1.16.2(@swc/helpers@0.5.23)
@@ -23454,7 +23420,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.111.1(@swc/core@1.16.2(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.28))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(postcss@8.5.28)(svgo@4.1.0)(uglify-js@3.19.3)
     optionalDependencies:
       '@swc/core': 1.16.2(@swc/helpers@0.5.23)
@@ -23466,7 +23432,7 @@ snapshots:
       postcss: 8.5.28
       uglify-js: 3.19.3
 
-  terser@5.51.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.18.0
