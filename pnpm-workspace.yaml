@@ -10,26 +10,7 @@ packages:
   - packages/fixtures
 
 minimumReleaseAge: 21600
-minimumReleaseAgeExclude:
-  - typescript
-  - react
-  - react-dom
-  - "@types/node"
-  - "@types/react"
-  - "@types/react-dom"
-  # TypeScript 7 distribue son compilateur natif dans des paquets par plateforme, tirés par
-  # `typescript@next` (tag republié chaque nuit). Sans cette exclusion, tout install à froid
-  # échoue dès qu'une nightly a moins de 15 jours.
-  - "@typescript/*"
-  - next
-  # Même motif que TypeScript : Next distribue son compilateur natif dans des paquets par
-  # plateforme (`@next/swc-*`) publiés avec `next`. Remplace l'entrée `@next/env` seule.
-  - "@next/*"
-  - sharp
-  - "@img/*"
 
-# Version EXACTE, pas une plage : c'est ce qui borne la levée de quarantaine ci-dessus à un
-# artefact connu.
 overrides:
   sharp: 0.35.5
   effect@<3.22.1: ^3.22.1
