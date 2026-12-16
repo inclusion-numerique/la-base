@@ -1,3 +1,10 @@
+## [1.0.2](https://github.com/inclusion-numerique/la-base/compare/v1.0.1...v1.0.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** corrige les failles connues des dépendances ([#488](https://github.com/inclusion-numerique/la-base/issues/488)) ([a495e1f](https://github.com/inclusion-numerique/la-base/commit/a495e1f738bb2a3bd037281041d5f14f35906a81))
+
 ## [1.0.1](https://github.com/inclusion-numerique/la-base/compare/v1.0.0...v1.0.1) (2026-12-16)
 
 
