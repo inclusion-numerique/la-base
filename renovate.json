@@ -1,0 +1,154 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:best-practices",
+    ":timezone(Europe/Paris)",
+    ":semanticCommits"
+  ],
+  "description": "Paquets npm par pnpm, actions GitHub, images Docker (Dockerfile, Compose, services de la CI), fournisseur OpenTofu et version d'OpenTofu. Chaque semaine, montées mineures et correctives regroupées ; une version publiée depuis moins de quinze jours est écartée, comme le fait la quarantaine de pnpm (minimumReleaseAge).",
+  "schedule": ["before 8am on saturday"],
+  "minimumReleaseAge": "15 days",
+  "internalChecksFilter": "strict",
+  "osvVulnerabilityAlerts": true,
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["before 8am on saturday"]
+  },
+  "packageRules": [
+    {
+      "description": "Le préréglage config:best-practices fixe un délai plus court pour npm dans une règle de paquets, qui l'emporte sur le délai général : sans cette règle, Renovate propose des versions que pnpm refuse encore d'installer.",
+      "matchDatasources": ["npm"],
+      "matchUpdateTypes": ["major", "minor", "patch"],
+      "minimumReleaseAge": "15 days"
+    },
+    {
+      "description": "Une surcharge de pnpm force la version corrigée d'une dépendance indirecte, dans la version majeure qu'attendent ses parents : une version majeure au-dessus les casserait.",
+      "matchDepTypes": ["pnpm-workspace.overrides"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "Regrouper les montées mineures et correctives dans une PR hebdomadaire ; chaque montée majeure garde sa propre PR.",
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "minor and patch updates"
+    },
+    {
+      "description": "Le CLI Prisma, son client et son adaptateur PostgreSQL sont épinglés à la même version exacte : ils montent ensemble.",
+      "matchPackageNames": ["prisma", "@prisma/**"],
+      "groupName": "Prisma"
+    },
+    {
+      "description": "Storybook et ses modules publient ensemble et exigent la même version : ils montent ensemble.",
+      "matchPackageNames": ["storybook", "@storybook/**"],
+      "groupName": "Storybook"
+    },
+    {
+      "description": "React, React DOM et leurs types suivent la même version : ils montent ensemble.",
+      "matchPackageNames": [
+        "react",
+        "react-dom",
+        "@types/react",
+        "@types/react-dom"
+      ],
+      "groupName": "React"
+    },
+    {
+      "description": "Next et ses modules publient ensemble : ils montent ensemble.",
+      "matchPackageNames": ["next", "@next/**"],
+      "groupName": "Next.js"
+    },
+    {
+      "description": "Les SDK Sentry partagent leur cœur et doivent rester à la même version : ils montent ensemble.",
+      "matchPackageNames": ["@sentry/**"],
+      "groupName": "Sentry"
+    },
+    {
+      "description": "Le CLI de commitlint et sa configuration conventionnelle publient ensemble : ils montent ensemble.",
+      "matchPackageNames": ["@commitlint/**"],
+      "groupName": "commitlint"
+    },
+    {
+      "description": "Les paquets de Tiptap publient ensemble et exigent la même version : ils montent ensemble.",
+      "matchPackageNames": ["@tiptap/**"],
+      "groupName": "Tiptap"
+    },
+    {
+      "description": "Les paquets de tRPC sont épinglés à la même version exacte : ils montent ensemble.",
+      "matchPackageNames": ["@trpc/**"],
+      "groupName": "tRPC"
+    },
+    {
+      "description": "semantic-release et ses modules montent ensemble.",
+      "matchPackageNames": ["semantic-release", "@semantic-release/**"],
+      "groupName": "semantic-release"
+    },
+    {
+      "description": "Une version majeure de Node.js se décide à la main, depuis le tableau de bord des dépendances : engines et volta de package.json, .nvmrc, image Docker et @types/node montent ensemble.",
+      "matchDepNames": ["node", "@types/node"],
+      "matchUpdateTypes": ["major"],
+      "groupName": "Node.js",
+      "dependencyDashboardApproval": true
+    },
+    {
+      "description": "Les versions mineures et correctives de Node.js portent ses correctifs de sécurité, qu'aucune alerte ne signale à Renovate pour une image Docker : elles montent dans une PR à part, sans attendre la quarantaine ni le samedi, dans tous les fichiers qui portent la version.",
+      "matchDepNames": ["node"],
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "groupName": "Node.js",
+      "schedule": ["at any time"],
+      "minimumReleaseAge": null,
+      "prPriority": 10
+    },
+    {
+      "description": "La version de Node.js monte aussi dans les contraintes qui admettent déjà la nouvelle, comme engines : tous les fichiers restent alignés sur l'image Docker.",
+      "matchDepNames": ["node"],
+      "rangeStrategy": "bump"
+    },
+    {
+      "description": "pnpm refuse de lire les archives npm de Cypress 16.4.0 et 16.5.0 : l'installation échoue, et bloque avec elle toutes les montées regroupées.",
+      "matchPackageNames": ["cypress"],
+      "allowedVersions": "!/^16\\.(4|5)\\.0$/"
+    },
+    {
+      "description": "Ces versions majeures cassent l'application : elles se décident à la main, depuis le tableau de bord des dépendances.",
+      "matchPackageNames": ["dotenv", "postcss-nested"],
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    },
+    {
+      "description": "PostgreSQL et les services locaux imitent la production : leurs versions majeures se décident à la main, depuis le tableau de bord des dépendances.",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["postgres", "maildev/maildev", "minio/**"],
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    },
+    {
+      "description": "L'infrastructure s'applique avec OpenTofu, dont le lockfile référence le registre d'OpenTofu, pas celui de Terraform.",
+      "matchDatasources": ["terraform-provider", "terraform-module"],
+      "registryUrls": ["https://registry.opentofu.org"]
+    },
+    {
+      "description": "La contrainte required_version vise OpenTofu, alors que le manager terraform la compare aux versions de Terraform : un manager dédié la suit à sa place.",
+      "matchManagers": ["terraform"],
+      "matchDepTypes": ["required_version"],
+      "enabled": false
+    },
+    {
+      "description": "La contrainte de version de l'infrastructure, suivie par le manager dédié, et la version installée en CI, que le manager github-actions lit dans l'entrée tofu_version de setup-opentofu, montent ensemble dans une PR à part.",
+      "matchDepNames": ["opentofu"],
+      "groupName": "OpenTofu"
+    }
+  ],
+  "customManagers": [
+    {
+      "description": "La contrainte de version d'OpenTofu de l'infrastructure suit les versions publiées par OpenTofu, pas celles de Terraform que lirait le manager terraform.",
+      "customType": "regex",
+      "managerFilePatterns": ["/^infrastructure/.+\\.tf$/"],
+      "matchStrings": ["required_version\\s*=\\s*\"(?<currentValue>[^\"]+)\""],
+      "depNameTemplate": "opentofu",
+      "packageNameTemplate": "opentofu/opentofu",
+      "datasourceTemplate": "github-releases",
+      "versioningTemplate": "hashicorp",
+      "extractVersionTemplate": "^v(?<version>.+)$"
+    }
+  ]
+}

@@ -57,7 +57,7 @@ Licence : [AGPL-3.0-or-later](./LICENSE)
 ## Prerequis
 
 - [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/) 24.24, version de `.nvmrc` (recommandation : utiliser [nvm](https://github.com/nvm-sh/nvm))
+- [Node.js](https://nodejs.org/) 24, dans la version de `.nvmrc` (recommandation : utiliser [nvm](https://github.com/nvm-sh/nvm))
 - [pnpm](https://pnpm.io/) 12.x
 - [Docker](https://www.docker.com/) et Docker Compose (optionnel mais recommande)
 - [PostgreSQL](https://www.postgresql.org/) (optionnel si Docker est utilise)
@@ -464,6 +464,14 @@ Les workflows sont dans `.github/workflows` :
    - Plan du stack projet, puis, avec l'option `apply`, approbation sur `infrastructure-approval` si le plan change vraiment l'infrastructure et application du plan approuve
    - La CI planifie aussi le stack projet quand une branche modifie `infrastructure/project/`
 
+7. **Node.js vulnerabilities** (chaque jour, et sur une PR qui change l'image de l'application)
+   - Compare la version de Node.js de l'image a la base de failles de Node.js avec [is-my-node-vulnerable](https://github.com/nodejs/is-my-node-vulnerable), et echoue si elle est vulnerable ou en fin de vie
+   - GitHub previent par e-mail l'auteur du dernier changement de son planning ; le correctif est la PR « Node.js » de Renovate
+
+### Montees de dependances
+
+[Renovate](https://docs.renovatebot.com), configure dans `renovate.json`, propose chaque samedi les montees de paquets npm, d'actions GitHub, d'images Docker et d'OpenTofu, apres la meme quarantaine de 15 jours que pnpm. Les versions mineures et correctives de Node.js font exception : elles portent ses correctifs de securite, et arrivent dans une PR a part, sans attendre. Ses PR passent toute la CI et se relisent comme les autres ; aucune n'est fusionnee automatiquement.
+
 ---
 
 ## Procedures de contribution
@@ -471,7 +479,7 @@ Les workflows sont dans `.github/workflows` :
 ### Branches
 
 - Creer les branches a partir d'une version a jour de `main`
-- Prefixer avec : `build/`, `chore/`, `ci/`, `docs/`, `feat/`, `fix/`, `perf/`, `refactor/`, `revert/`, `style/` ou `test/`
+- Prefixer avec : `build/`, `chore/`, `ci/`, `docs/`, `feat/`, `fix/`, `perf/`, `refactor/`, `revert/`, `style/` ou `test/` ; Renovate cree les siennes sous `renovate/`
 - Ref : [Conventional Commits](https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index)
 
 ### Commits
