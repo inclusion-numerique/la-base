@@ -1,0 +1,38 @@
+name: Node.js vulnerabilities
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  pull_request:
+    paths:
+      - docker/web/Dockerfile
+      - .github/workflows/node-vulnerabilities.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    name: Check Node.js
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Read the Node.js version of the image
+        id: image
+        run: |
+          version=$(sed -nE 's/^FROM node:([0-9]+\.[0-9]+\.[0-9]+).*/\1/p' docker/web/Dockerfile)
+          if [ -z "$version" ]; then
+            echo "::error::No exact Node.js version in docker/web/Dockerfile"
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Check against the Node.js security database
+        uses: nodejs/is-my-node-vulnerable@c37a56bad56e34fe5223ddd3cb223cc4158136ae # v1.6.1
+        with:
+          node-version: ${{ steps.image.outputs.version }}
+          platform: linux
