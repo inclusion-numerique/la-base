@@ -7,7 +7,7 @@
   "engines": {
     "node": "^24.24"
   },
-  "packageManager": "pnpm@12.6.0",
+  "packageManager": "pnpm@12.10.0",
   "scripts": {
     "build": "pnpm -r build",
     "cli": "dotenv -- ./apps/cli/node_modules/.bin/tsx apps/cli/src/index.ts",
